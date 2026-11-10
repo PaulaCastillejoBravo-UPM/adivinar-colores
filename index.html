@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Paula Castillejo Bravo">
+        
+        <title>Juego de colores</title>
+        
+        <link rel="stylesheet" href="css/estilos.css">
+        
+        <script src="js/menu.js" defer></script>
+        <script src="js/inicio.js" defer></script>
+        <script src="js/partida.js" defer></script>
+        <script src="js/records.js" defer></script>
+        <script src="js/login.js" defer></script>
+    </head>
+
+    <body data-page="inicio">
+        <header class="cabecera">
+            <nav class="menu" aria-label="Menú principal">
+                <a class="emblema" href="#" aria-label="Inicio">
+                    <img src="imgs/sakura.svg" class="sakura" alt="Emblema Sakura">
+                </a>
+
+                <div class="grupo-navegacion">
+                    <button id="inicio" class="enlace-menu" type="button">Inicio</button>
+                    <button id="juego" class="enlace-menu" type="button">Juego</button>
+                    <button id="records" class="enlace-menu" type="button">Récords</button>
+                </div>
+
+                <div class="grupo-usuario">
+                    <button id="registro" class="boton-registro" type="button">Registrarse</button>
+                    <button id="login" class="boton-login" type="button">Iniciar sesión</button>
+                </div>
+            </nav>
+        </header>
+        
+        <main id="app"></main>
+
+        <footer class="pie">
+            <p>© 2026 · Juego de colores · Paula Castillejo Bravo</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,51 @@
+<section class="partida">
+    <header class="cabecera-partida">
+        <h1>¡Descubre la combinación secreta!</h1>
+        <p>Intento <span id="intento-actual">1</span> de 12</p>
+    </header>
+
+    <div class="contenido-partida">
+        <div class="zona-juego">
+            <div class="combinacion-actual">
+                <h2>Tu combinación</h2>
+                <div id="colores-seleccionados"></div>
+            
+                <div class="acciones-partida">
+                    <button id="comprobar" disabled>Comprobar</button>
+                    <button id="borrar" disabled>Borrar</button>
+                </div>
+            </div>
+
+            <div class="selector-colores">
+                <h2>Elige un color</h2>
+                <div id="paleta"></div>
+            </div>
+        </div>
+
+        <aside class="historial-intentos">
+            <header class="cabecera-historial">
+                <h2>Historial de intentos</h2>
+                
+                <button type="button" id="boton-informacion"
+                        aria-label="Cómo interpretar las pistas"
+                        aria-expanded="false">
+                    ⓘ
+                </button>
+            </header>
+            
+            <div id="lista-intentos"></div>
+        </aside>
+    </div>
+
+    <div class="panel-resultado oculto" id="panel-resultado">
+        <div class="contenido-resultado">
+            <p id="tipo-resultado"></p>
+            <h2 id="mensaje-resultado"></h2>
+            <p id="texto-resultado"></p>
+
+            <div id="solucion-resultado"></div>
+
+            <button id="reiniciar">Jugar de nuevo</button>
+        </div>
+    </div>
+</section>

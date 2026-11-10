@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <defs>
+        <linearGradient id="rojo" x1="0" y1="-27" x2="0" y2="0"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FF0000"/>
+            <stop offset="100%" stop-color="#FF0000" stop-opacity="0"/>
+        </linearGradient>
+
+         <linearGradient id="verde" x1="0" y1="-27" x2="0" y2="0"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00A651"/>
+            <stop offset="100%" stop-color="#00A651" stop-opacity="0"/>
+        </linearGradient>
+
+        <linearGradient id="azul" x1="0" y1="-27" x2="0" y2="0"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#0066FF"/>
+            <stop offset="100%" stop-color="#0066FF" stop-opacity="0"/>
+        </linearGradient>
+
+        <linearGradient id="amarillo" x1="0" y1="-27" x2="0" y2="0"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFD600"/>
+            <stop offset="100%" stop-color="#FFD600" stop-opacity="0"/>
+        </linearGradient>
+
+        <linearGradient id="blanco" x1="0" y1="-27" x2="0" y2="0"
+                        gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+
+    <g transform="translate(32 32)">
+
+        <path d="M0 0 C-12 -5 -13 -19 0 -27
+                 C13 -19 12 -5 0 0"
+              fill="url(#rojo)"/>
+
+        <path d="M0 0 C-12 -5 -13 -19 0 -27
+                 C13 -19 12 -5 0 0"
+              fill="url(#azul)"
+              transform="rotate(72)"/>
+
+        <path d="M0 0 C-12 -5 -13 -19 0 -27
+                 C13 -19 12 -5 0 0"
+              fill="url(#verde)"
+              transform="rotate(144)"/>
+
+        <path d="M0 0 C-12 -5 -13 -19 0 -27
+                 C13 -19 12 -5 0 0"
+              fill="url(#amarillo)"
+              transform="rotate(216)"/>
+
+        <path d="M0 0 C-12 -5 -13 -19 0 -27
+                 C13 -19 12 -5 0 0"
+              fill="url(#blanco)"
+              transform="rotate(288)"/>
+    </g>
+
+    <circle cx="32" cy="32" r="3" fill="#F8F0E8" />
+</svg>

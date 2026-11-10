@@ -1,0 +1,39 @@
+<section class="registro">
+    <div class="formulario-registro">
+        <header class="cabecera-registro">
+            <h1>Crear una cuenta</h1>
+            <p>Únete y guarda tus mejores partidas.</p>
+        </header>
+
+        <form id="form-registro">
+            <div class="campo-registro">
+                <label for="usuario">Nombre de usuario</label>
+                <input type="text" id="usuario" name="usuario" placeholder="Tu nombre de usuario" required>
+            </div>
+
+            <div class="campo-registro">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+            </div>
+
+            <div class="campo-registro">
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="contrasena" placeholder="Introduce una contraseña" required>
+            </div>
+
+            <div class="campo-registro">
+                <label for="confirmar-contrasena">Confirmar contraseña</label>
+                <input type="password" id="confirmar-contrasena" name="confirmar-contrasena" placeholder="Confirma tu contraseña" required>
+            </div>
+
+            <button type="button" id="registrarse">Registrarse</button>
+        </form>
+
+        <p id="resultado-registro"></p>
+
+        <p class="enlace-login">
+            ¿Ya tienes cuenta? 
+            <a href="#" id="ir-login">Inicia sesión</a>
+        </p>
+    </div>
+</section>

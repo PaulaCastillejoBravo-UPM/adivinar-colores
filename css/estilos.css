@@ -1,0 +1,895 @@
+:root {
+    --fondo: #FAF9F6;
+    --texto: #292D42;
+
+    --granate: #4A263D;
+    --rosa-oscuro: #8F425E;
+    --rosa: #D98BA7;
+    --rosa-claro: #F0C7D5;
+    --crema: #F8F0E8;
+
+    --gris-rosa: #C9BEC4;
+    --gris-oscuro: #756B72;
+
+    --fondo-superpuesto: rgba(41, 45, 66, 0.55);
+    
+    --victoria-fondo: #D5EBDD;
+    --victoria-texto: #315C43;
+
+    --derrota-fondo: #F0C7D5;
+    --derrota-texto: #783B55;
+
+    --sombra-boton: rgba(74, 38, 61, 0.18);
+    --sombra-boton-hover: rgba(74, 38, 61, 0.22);
+    --sombra-boton-activo: rgba(74, 38, 61, 0.15);
+
+    --record-segundo: #F4D9DF;
+    --record-tercero: #F6E6E3;
+
+    --error-texto: #B13B4B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+.cabecera {
+    padding: 20px 32px;
+}
+
+.menu {
+    max-width: 1200px;
+    min-height: 76px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background-color: var(--granate);
+    border-radius: 16px;
+}
+
+.emblema {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.sakura {
+    width: 44px;
+    height: 44px;
+}
+
+.grupo-navegacion,
+.grupo-usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.enlace-menu,
+.boton-registro,
+.boton-login {
+    border: none;
+    background: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.enlace-menu,
+.boton-registro,
+.boton-login {
+    color: var(--rosa-claro);
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.enlace-menu.activo {
+    background-color: var(--rosa-claro);
+    color: var(--granate);
+}
+
+.enlace-menu:hover {
+    background-color: var(--rosa-oscuro);
+    color: var(--crema);
+}
+
+.enlace-menu.activo:hover {
+    background-color: var(--rosa-claro);
+    color: var(--granate);
+}
+
+.boton-registro.activo,
+.boton-login.activo {
+    color: var(--rosa);
+    font-size: 16px;
+}
+
+.boton-registro:hover, 
+.boton-login:hover {
+    color: var(--rosa);
+    font-size: 16px;
+    transform: translateY(-2px);
+}
+
+
+.bienvenida {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.texto-bienvenida,
+.emblema-bienvenida {
+    width: 50%;
+    text-align: center;
+}
+
+.emblema-bienvenida {
+    transform: translateY(-15px);
+}
+
+.emblema-bienvenida img {
+    width: clamp(200px, 30vw, 440px);
+    height: auto;
+}
+
+.texto-bienvenida h1 {
+    font-family: Georgia, serif;
+    color: var(--granate);
+}
+
+.texto-bienvenida h2 {
+    font-family: Arial, sans-serif;
+    color: var(--rosa-oscuro);
+}
+
+.texto-bienvenida p {
+    font-family: Arial, sans-serif;
+    color: var(--texto);
+}
+
+
+.pie {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid var(--rosa-claro);
+}
+
+.pie p {
+    font-size: 13px;
+    color: var(--texto);
+}
+
+
+.juego {
+    max-width: 1100px;
+    min-height: 65vh;
+    margin: 0 auto;
+    padding: 40px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.juego h1 {
+    font-family: Georgia, serif;
+    color: var(--granate);
+    margin: 0 0 24px;
+}
+
+.juego p {
+    font-family: Arial, sans-serif;
+    color: var(--texto);
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.juego .mensaje-animo {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--rosa-oscuro);
+    margin-top: 12px;
+}
+
+.boton-juego {
+    padding: 20px 40px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--granate);
+    color: var(--crema);
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.boton-juego:hover {
+    background-color: var(--rosa-oscuro);
+    transform: translateY(-2px);
+}
+
+
+.partida {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 24px;
+}
+
+.cabecera-partida {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cabecera-partida h1 {
+    font-family: Georgia, serif;
+    color: var(--granate);
+    margin-bottom: 10px;
+}
+
+.cabecera-partida p {
+    color: var(--rosa-oscuro);
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.contenido-partida {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 50%;
+    gap: 35px;
+    align-items: start;
+}
+
+.zona-juego {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    padding: 25px;
+    background-color: var(--crema);
+    border-radius: 18px;
+}
+
+.combinacion-actual {
+    width: 100%;
+    text-align: center;
+}
+
+.combinacion-actual h2,
+.selector-colores h2,
+.historial-intentos h2 {
+    font-family: Georgia, serif;
+    color: var(--granate);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#colores-seleccionados {
+    min-height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.acciones-partida {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.acciones-partida button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--granate);
+    color: var(--crema);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.acciones-partida button:hover:not(:disabled) {
+    background-color: var(--rosa-oscuro);
+    transform: translateY(-2px);
+}
+
+.acciones-partida button:disabled {
+    background-color: var(--gris-rosa);
+    color: var(--gris-oscuro);
+    cursor: not-allowed;
+}
+
+.selector-colores {
+    width: 100%;
+    text-align: center;
+}
+
+#paleta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boton-color {
+    width: 58px;
+    height: 58px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    mask-image: url("../imgs/sakura-solida.svg");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    transition: transform 0.25s ease;
+}
+
+.boton-color:hover {
+    transform: scale(1.15);
+}
+
+.cabecera-historial {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cabecera-historial h2 {
+    margin: 0;
+}
+
+.historial-intentos {
+    padding: 12px;
+    background-color: var(--crema);
+    border-radius: 18px;
+    text-align: center;
+}
+
+#boton-informacion {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--rosa-oscuro);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--rosa-oscuro);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease;
+}
+
+#boton-informacion:hover {
+    background-color: var(--rosa-oscuro);
+    color: var(--crema);
+    transform: scale(1.1);
+}
+
+#informacion-pistas {
+    position: absolute;
+    top: calc(100% + 10px);
+    right:0;
+    z-index: 10;
+    width: 260px;
+    padding: 16px;
+    background-color: var(--crema);
+    border-radius: 12px;
+    border: 1px solid var(--rosa-claro);
+    box-shadow: 0 4px 12px var(--sombra-boton);
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+#informacion-pistas p {
+    margin: 0 0 8px;
+}
+
+#informacion-pistas p:last-child {
+    margin-bottom: 0;
+}
+
+#lista-intentos {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.posicion-color {
+    width: 58px;
+    height: 58px;
+
+    mask-image: url("../imgs/sakura-borde.svg");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    background-color: var(--rosa-oscuro);
+    cursor: pointer;
+}
+
+.posicion-marco {
+    width: 68px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.posicion-marco.seleccionada {
+    outline: 2px dotted var(--rosa);
+    outline-offset: -2px;
+    border-radius: 50%;
+}
+
+.posicion-marco.ocupada {
+    cursor: pointer;
+}
+
+.fila-intento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px;
+    background-color: var(--crema);
+    border-radius: 10px;
+    border: 1px solid var(--rosa-claro);
+}
+
+.colores-intento {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sakura-intento {
+    width: 28px;
+    height: 28px;
+
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+
+.resultado-intento {
+    display: grid;
+    grid-template-columns: repeat(2, 12px);
+    gap: 4px;
+}
+
+.ficha {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.ficha.negra {
+    background-color: var(--granate);
+}
+
+.ficha.blanca {
+    background-color: var(--crema);
+    border: 1px solid var(--rosa-oscuro);
+}
+
+.panel-resultado {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--fondo-superpuesto);
+    z-index: 100;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.panel-resultado.oculto {
+    display: none;
+}
+
+.contenido-resultado {
+    width: 450px;
+    max-width: 100%;
+    padding: 35px;
+    box-sizing: border-box;
+    background-color: var(--fondo);
+    border: 2px solid var(--rosa-claro);
+    border-radius: 24px;
+    text-align: center;
+    color: var(--texto);
+}
+
+#tipo-resultado {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    background-color: var(--victoria-fondo);
+    color: var(--victoria-texto);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#tipo-resultado.victoria {
+    background-color: var(--victoria-fondo);
+    color: var(--victoria-texto);
+}
+
+#tipo-resultado.derrota {
+    background-color: var(--derrota-fondo);
+    color: var(--derrota-texto);
+}
+
+#mensaje-resultado {
+    margin: 0 0 12px;
+    color: var(--granate);
+    font-size: 1.7rem;
+}
+
+#texto-resultado {
+    margin: 0;
+    color: var(--texto);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#solucion-resultado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    padding: 18px;
+    background-color: var(--crema);
+    border-radius: 16px;
+}
+
+#solucion-resultado .sakura-intento {
+    width: 48px;
+    height: 48px;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+
+#reiniciar {
+    padding: 13px 30px;
+    border: 2px solid var(--granate);
+    border-radius: 25px;
+    background-color: var(--granate);
+    color: var(--crema);
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px var(--sombra-boton);
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#reiniciar:hover {
+    background-color: var(--rosa-oscuro);
+    border-color: var(--rosa-oscuro);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 14px var(--sombra-boton-hover);
+}
+
+#reiniciar:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: 0 2px 5px var(--sombra-boton-activo);
+}
+
+#reiniciar:focus-visible {
+    outline: 3px solid var(--rosa);
+    outline-offset: 4px;
+}
+
+.records {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.cabecera-records {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.cabecera-records h1 {
+    color: var(--granate);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.cabecera-records p {
+    color: var(--rosa-oscuro);
+    font-size: 1.05rem;
+}
+
+.tabla-records {
+    overflow-x: auto;
+    background-color: var(--crema);
+    border-radius: 18px;
+}
+
+.tabla-records table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tabla-records th {
+    padding: 16px 12px;
+    background-color: var(--granate);
+    color: var(--crema);
+    font-weight: bold;
+}
+
+.tabla-records tbody tr.top-1 {
+    background-color: var(--rosa-claro);
+    font-weight: bold;
+}
+
+.tabla-records tbody tr.top-2 {
+    background-color: var(--record-segundo);
+}
+
+.tabla-records tbody tr.top-3 {
+    background-color: var(--record-tercero);
+}
+
+.registro,
+.login {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 14px;
+}
+
+.formulario-registro,
+.formulario-login {
+    width: min(100%, 480px);
+    padding: 35px;
+    background-color: var(--crema);
+    border-radius: 18px;
+}
+
+.cabecera-registro,
+.cabecera-login {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cabecera-registro h1,
+.cabecera-login h1 {
+    font-family: Georgia, serif;
+    color: var(--granate);
+    margin: 0 0 10px;
+}
+
+.cabecera-registro p,
+.cabecera-login p {
+    color: var(--rosa-oscuro);
+    margin: 0;
+    line-height: 1.5;
+}
+
+#form-registro,
+#form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-registro,
+.campo-login {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.campo-registro label,
+.campo-login label {
+    color: var(--granate);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.campo-registro input,
+.campo-login input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 9px;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.campo-registro input:focus,
+.campo-login input:focus {
+    outline: none;
+    border-color: var(--rosa-oscuro);
+    box-shadow: 0 0 5px var(--sombra-boton);
+}
+
+#registrarse,
+#iniciar-sesion {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--granate);
+    color: var(--crema);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+#registrarse:hover,
+#iniciar-sesion:hover {
+    background-color: var(--rosa-oscuro);
+    transform: translateY(-2px);
+}
+
+.enlace-login,
+.enlace-registro {
+    margin: 22px 0 0;
+    text-align: center;
+    font-size: 14px;
+    color: var(--texto);
+}
+
+.enlace-login a,
+.enlace-registro a {
+    color: var(--rosa-oscuro);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.enlace-login a:hover,
+.enlace-registro a:hover {
+    color: var(--granate);
+    text-decoration: underline;
+}
+
+#resultado-registro,
+#resultado-login {
+    margin: 18px 0 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+#resultado-registro:empty,
+#resultado-login:empty {
+    display: none;
+}
+
+
+@media (max-width: 720px) {
+    .cabecera {
+        padding: 12px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .grupo-navegacion,
+    .grupo-usuario {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 800px) {
+    .bienvenida {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 12px;
+    }
+
+    .texto-bienvenida,
+    .emblema-bienvenida {
+        width: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    .contenido-partida {
+        grid-template-columns: 1fr;
+    }
+
+    .historial-intentos {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .partida {
+        padding: 20px 12px;
+    }
+
+    .zona-juego {
+        padding: 18px 12px;
+    }
+
+    #paleta {
+        gap: 14px;
+    }
+
+    .boton-color {
+        width: 48px;
+        height: 48px;
+    }
+
+    .acciones-partida {
+        flex-wrap: wrap;
+    }
+}
